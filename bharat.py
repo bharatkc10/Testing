@@ -8,7 +8,7 @@ for i in range(1,4):
       break
    else:
       if i==3:
-         print('chud gaye guru')
+         print('heheh')
          break
       print(3-i,'attempts left')'''
 
